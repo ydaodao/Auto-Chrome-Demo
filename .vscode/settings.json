@@ -1,0 +1,7 @@
+{
+    // "code-runner.cwd": "D:\\Study2\\AI-news",
+    // "code-runner.runInTerminal": true,
+    "code-runner.executorMap": {
+        "python": "set PYTHONIOENCODING=utf-8 && set PYTHONPATH=D:\\Study2\\Auto-Chrome-Demo && $pythonPath -u $fullFileName"
+    }
+}

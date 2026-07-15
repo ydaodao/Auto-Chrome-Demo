@@ -4,8 +4,8 @@ __pycache__/
 *$py.class
 
 # 环境变量和密钥
-.env
-.env.*
+# .env
+# .env.*
 
 # 数据库
 *.backup.db
@@ -13,7 +13,7 @@ __pycache__/
 # *.sqlite3
 
 # VS Code
-.vscode/
+# .vscode/
 .venv/
 
 # 自定义
